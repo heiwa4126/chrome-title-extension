@@ -32,7 +32,8 @@
 		"sbom": "trivy fs --scanners vuln --format spdx-json --output sbom.spdx.json .",
 		"osv-scan": "osv-scanner .",
 		"cloc": "cloc $(git ls-files|grep -Fv pnpm-lock.yaml)",
-		"lizard": "lizard -EDuplicate -w ."
+		"lizard": "lizard -EDuplicate -w .",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@types/chrome": "^0.3.9",
